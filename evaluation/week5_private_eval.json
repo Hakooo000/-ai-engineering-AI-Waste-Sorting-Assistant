@@ -1,0 +1,52 @@
+[
+  {
+    "filename": "UHW_Cardboard_101__3369cbce1d41.png",
+    "sha256_prefix": "1ed3b2e17611",
+    "label": "Cardboard"
+  },
+  {
+    "filename": "UHW_Cardboard_110__410a5a38531d.png",
+    "sha256_prefix": "109d776471e9",
+    "label": "Cardboard"
+  },
+  {
+    "filename": "UHW_Glass_14__46f2a3765b23.png",
+    "sha256_prefix": "273a1c75f07a",
+    "label": "Glass"
+  },
+  {
+    "filename": "UHW_Glass_16__7400a2520bbf.png",
+    "sha256_prefix": "de1d00e265c8",
+    "label": "Glass"
+  },
+  {
+    "filename": "UHW_Metal_16__e9d29a2bc5b1.png",
+    "sha256_prefix": "7b235ad3db6e",
+    "label": "Metal"
+  },
+  {
+    "filename": "UHW_Metal_21__924f3f093ae9.png",
+    "sha256_prefix": "92982845e80b",
+    "label": "Metal"
+  },
+  {
+    "filename": "UHW_Paper_1__0ede1fd1df41.png",
+    "sha256_prefix": "2590c3eb7f3a",
+    "label": "Paper"
+  },
+  {
+    "filename": "UHW_Paper_12__d12fcfd751d7.png",
+    "sha256_prefix": "da1fe4a6b052",
+    "label": "Paper"
+  },
+  {
+    "filename": "UHW_Plastic_106__a38323032b95.png",
+    "sha256_prefix": "bbfad53f3335",
+    "label": "Plastic"
+  },
+  {
+    "filename": "UHW_Plastic_108__1b8a2f3a79a6.png",
+    "sha256_prefix": "a6fb1778563a",
+    "label": "Plastic"
+  }
+]
