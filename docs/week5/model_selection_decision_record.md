@@ -2,7 +2,7 @@
 **Project:** AI Waste Sorting Assistant  
 **Course:** SAIA 3113 — AI Engineering (Topic 5)  
 **Author:** Ahmad Haziq bin Ahmad Khairuman (A24AI0007)  
-**MSDR Version:** 1.1 (Post-Balancing Empirical Run)  
+**MSDR Version:** 1.2 (Post-Balancing Empirical Run — TrashNet Augmented)  
 **Date:** 25 December 2026  
 **Decision Status:** **Selected (Provisional for Topic 6 Integration) — `EfficientNetB0`**
 
@@ -22,7 +22,7 @@
   * `NFR3`: Macro F1-score $\ge 0.80$, with per-class recall $\ge 0.70$.
   * `NFR5`: Serialized model checkpoint size $\le 25\text{ MB}$ (or lightweight CPU deployable).
   * `RAI1–RAI4`: Confidence thresholding ($\tau = 0.70$), class equity, local in-memory inference (zero PII retention), and hazardous-waste disclaimers.
-* **Dataset Update (Balanced Corpus):** Following the Topic 4 `GO WITH CONDITIONS` audit (`N = 739`, `6.2:1` imbalance between `Cardboard` and `Glass`), additional samples were added to balance all five classes prior to Topic 5 modeling.
+* **Dataset Update (Balanced Corpus):** Following the Topic 4 `GO WITH CONDITIONS` audit of the initial Mendeley dataset (`N = 739`, `6.2:1` imbalance between `Cardboard` and `Glass`), additional samples were added from the **TrashNet dataset** (`https://huggingface.co/datasets/garythung/trashnet`) to balance all five classes prior to Topic 5 modeling.
 * **Verified Split (`N = 1,515` total images):**
   * **Training set:** `1,060` images (70%)
   * **Validation set:** `227` images (15%) — used strictly for model selection
@@ -112,7 +112,7 @@
 ### 6.4 Key Failure Analysis
 1. **Primary Error Pattern (`Paper` $\rightarrow$ `Cardboard`):** **11 out of 46 `Paper` images** were misclassified as `Cardboard` (giving `Cardboard` high recall `0.978` but lower precision `0.710`). This is caused by visual overlap between brown/thick paper sheets and corrugated cardboard textures.
 2. **Secondary Error Pattern (`Plastic` Dispersion):** `Plastic` recall was `0.674` (31/46), with misclassifications spread across `Cardboard` (6), `Glass` (4), and `Metal` (3), likely due to transparent or reflective plastic packaging mimicking glass/metal highlights.
-3. **Positive Highlight (`Glass` & `Metal`):** Balancing the dataset completely resolved the Topic 4 minority-class risk—`Glass` now achieves **`0.857` F1** (`0.848` recall) and `Metal` achieves **`0.854` F1** (`0.911` recall).
+3. **Positive Highlight (`Glass` & `Metal`):** Balancing the dataset with additional samples from TrashNet (`garythung/trashnet`) completely resolved the Topic 4 minority-class risk—`Glass` now achieves **`0.857` F1** (`0.848` recall) and `Metal` achieves **`0.854` F1** (`0.911` recall).
 
 ---
 
@@ -145,8 +145,9 @@
 ---
 
 ## 10. Decision Version & Sign-Off
-* **MSDR Version:** `1.1`  
+* **MSDR Version:** `1.2`  
 * **Date:** `25 December 2026`  
 * **Owner:** Ahmad Haziq bin Ahmad Khairuman (`A24AI0007`)  
+* **Dataset Sources:** Mendeley Waste Classification Dataset (v1) + TrashNet (`https://huggingface.co/datasets/garythung/trashnet`)  
 * **Models Evaluated:** `SimpleCNN` (baseline), `MobileNetV2` (ImageNet-1K), `EfficientNetB0` (ImageNet-1K)  
 * **Linked Artefacts:** `notebooks/week5_model_selection.ipynb`, `evaluation/week5_evaluation_results.csv`, `docs/week4_data_quality_report.md`, `README.md`
