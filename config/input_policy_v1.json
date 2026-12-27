@@ -1,0 +1,20 @@
+{
+  "policy_id": "input-policy-v1",
+  "modality": "images",
+  "allowed_extensions": [
+    ".jpeg",
+    ".jpg",
+    ".png"
+  ],
+  "max_bytes": 10485760,
+  "min_resolution_px": [
+    32,
+    32
+  ],
+  "target_shape": [
+    224,
+    224,
+    3
+  ],
+  "privacy_rule": "Local in-memory inference only; reject extra/PII payload keys."
+}

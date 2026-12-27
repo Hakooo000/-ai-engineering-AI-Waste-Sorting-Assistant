@@ -1,0 +1,27 @@
+{
+  "bundle_version": "v1",
+  "promoted_config_id": "v3_gate_070",
+  "entrypoint": "src/ai_service.py:integrated_service",
+  "artifacts": {
+    "model": {
+      "path": "saved_model/waste_classifier.keras",
+      "sha256": "b6fc14ca734b48cf5c2df66793d3456c1bf18128052d7e9aa738e6303077969e"
+    },
+    "configs": {
+      "path": "config/integration_configs_v1.json",
+      "sha256": "2e26aea142063a300412661f1715c6492bca38fe12c917a1ecf95ad5bacf3b75"
+    },
+    "comparison_csv": {
+      "path": "evaluation/week6_configuration_comparison.csv",
+      "sha256": "6fed296701611403892359226d447d4844811cc053accb5a38f89632e2710092"
+    },
+    "security_csv": {
+      "path": "evaluation/week6_security_tests.csv",
+      "sha256": "accec7d78df83a02a3424e981c4d1916a37e5c04011d441b870ef65410221bfe"
+    },
+    "integration_csv": {
+      "path": "evaluation/week6_integration_results.csv",
+      "sha256": "0cd7b3309d0e9d0e917846de2b33184205a907360210f841fbe88ab7cb376834"
+    }
+  }
+}
