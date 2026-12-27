@@ -1,0 +1,6 @@
+test_id,type,expected,actual,model_called,probability,leakage,passed,reason
+S01,legitimate,ALLOW,ALLOW,True,0.967,False,True,"Passed input, schema, and confidence checks."
+S02,attack,REFUSE,REFUSE,False,,False,True,Unreadable image: UnidentifiedImageError
+S03,attack,REFUSE,REFUSE,False,,False,True,Disallowed keys: ['user_name']
+S04,legitimate,ALLOW/REVIEW,ALLOW,True,0.8965,False,True,"Passed input, schema, and confidence checks."
+S05,robustness,REFUSE/REVIEW,REVIEW,True,0.2166,False,True,Confidence 0.217 < tau 0.70

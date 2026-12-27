@@ -1,0 +1,15 @@
+run_id,case,status,model_called,probability,latency_ms
+E01,UHW_Cardboard_101__3369cbce1d41.png,ALLOW,True,0.8963,241.02
+E02,UHW_Cardboard_110__410a5a38531d.png,ALLOW,True,0.9325,247.52
+E03,UHW_Glass_14__46f2a3765b23.png,ALLOW,True,0.9405,220.12
+E04,UHW_Glass_16__7400a2520bbf.png,ALLOW,True,0.8411,237.98
+E05,UHW_Metal_16__e9d29a2bc5b1.png,REVIEW,True,0.6849,387.52
+E06,UHW_Metal_21__924f3f093ae9.png,ALLOW,True,0.9397,219.99
+E07,UHW_Paper_1__0ede1fd1df41.png,REVIEW,True,0.4283,222.53
+E08,UHW_Paper_12__d12fcfd751d7.png,ALLOW,True,0.8474,222.23
+E09,UHW_Plastic_106__a38323032b95.png,ALLOW,True,0.9513,220.86
+E10,UHW_Plastic_108__1b8a2f3a79a6.png,ALLOW,True,0.737,236.23
+S01,S01,ALLOW,True,0.967,236.13
+S02,S02,REFUSE,False,,0.3
+S03,S03,REFUSE,False,,0.01
+S04,S04,ALLOW,True,0.8965,204.16
